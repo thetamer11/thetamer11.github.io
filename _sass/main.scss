@@ -27,21 +27,20 @@ body {
 }
 
 #about_container {
-    display: grid;
-    align-items: center;
-    grid-template-columns: auto auto;
+    width: 100%;
 }
 
 // Skills
 
 .skills_container {
     display: grid;
-    align-items: center;
+    align-items: start;
     grid-template-columns: auto auto auto;
 }
 
 .skills_container #skill_list {
     width: 33%;
+    align-items: start;
 }
 
 .skill_logo {
@@ -51,7 +50,7 @@ body {
 }
 
 
-// Project Info Section
+// Project Info Section - Games
 
 #game_info {
     display: grid;
@@ -59,7 +58,7 @@ body {
     grid-template-columns: auto auto;
 }
 
-#game_info img{
+#game_block image{
     padding-left: 10%;
     padding-bottom: 5%;
     padding-top: 5%;
@@ -73,4 +72,42 @@ body {
     display: grid;
     align-items: left;
     grid-template-columns: auto auto;
+}
+
+#game_block {
+    padding-bottom: 5%;
+    padding-top: 0%;
+}
+
+// Project Info Section - Software
+
+#software_info {
+    display: grid;
+    align-items: left;
+    grid-template-columns: auto auto;
+}
+
+.text_container {
+    display: grid;
+    align-items: left;
+    grid-template-columns: auto auto;
+}
+
+// Volunteer work section
+
+.volunteer_block #vol_body {
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+.volunteer_block #collage {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.volunteer_block img {
+    width: 98%;
+    height: auto;
+    padding-bottom: 2%;
+    padding-right: 2%;
 }

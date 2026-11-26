@@ -15,7 +15,9 @@ layout: home
 
         I'm a AAA games engineer. I have experience in gameplay systems, network, porting, and tools engineering. 
         <br><br>
-        Presently I work at Toys for Bob as a Software Engineer and  previously at Unity/Vivox as a Network Engineer. I also volunteer my time towards organizing Boston Game Dev. 
+        Currently I work at Toys for Bob as a Software Engineer. Previously a Network Engineer at Unity/Vivox.
+        <br><br>
+        I also volunteer my time towards organizing Boston Game Dev. 
         </p>
     </div>
     <div id="item">
@@ -29,6 +31,7 @@ layout: home
 <h1> Games and Software </h1> 
 {% for game in site.games %}
 
+<div id="game_block">
 {% if game.game %}
 
   <h1>
@@ -68,13 +71,27 @@ layout: home
           </li>
         {% endfor %}
         </ul>
-      </div>  
-    </div>
+      </div> 
+
+      <div id="inf_item">
+        <h2>Responsibilities</h2>
+        <ul>
+        {% for resp in game.Responsibilities %}
+          <li> 
+            {{ resp }}
+          </li>
+        {% endfor %}
+        </ul>
+      </div>
+
+    </div> <!-- id=info_box -->
     
+    <!-- Trailer -->
     <div id="image">
       <iframe width="560" height="315" src="{{ game.trailer }}" title="{{ game.title }} trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
-  </div>
+
+  </div> <!-- id=game_info -->
 
   <div>
     <p>
@@ -82,9 +99,63 @@ layout: home
     </p>
   </div>
 
+  </div> <!-- Game Block -->
+
 {% else %}
 
   <h1> {{ game.title }} </h1>
+
+  <div id="software_info">
+
+    <div class="text_content">
+
+      <div id="text_item">
+        <h2>Project Info:</h2>
+        <ul>
+          <li> 
+            Dev Time: <strong>{{ game.TimeAtComp }}</strong>
+          </li>
+          <li>
+            Role: <strong>{{ game.Role }}</strong>
+          </li>
+        </ul>
+      </div> <!-- text_item -->
+
+      <div id="text_item">
+        <h2>Tech:</h2>
+        <ul>
+          {% for tech in game.Tech %}
+          <li> 
+            {{ tech }}
+          </li>
+          {% endfor %}
+        </ul>
+      </div> <!-- text_item -->
+
+      <div id="text_item">
+        <h2>Responsibilities:</h2>
+        <ul>
+          {% for resp in game.Responsibilities %}
+          <li> 
+            {{ resp }}
+          </li>
+          {% endfor %}
+        </ul>
+      </div> <!-- text_item -->
+
+    </div> <!-- text_content -->
+
+    <div id="image">
+      <img id="CompanyImage" src="{{ game.icon }}">
+    </div>
+
+  </div> <!-- Software_info -->
+  
+  <div>
+    <p>
+      {{ game.content }}
+    </p>
+  </div>
 
 {% endif %}
 
@@ -96,12 +167,6 @@ layout: home
 <!-- About Container -->
 
 <div id="about_container">
-<div>
-  <h1>About</h1>
-  <p>
-  This is my about me. Lots of words here! Wow
-  </p>
-</div>
 
 <div>
   <h1>Skills</h1>
@@ -118,29 +183,74 @@ layout: home
     
     <div id="skill_list">
       <h2>Languages</h2>
-      <div>
+      <ul>
         {% for lang in site.data.langs %}
-          <div>
+          <li>
           {{ lang.name }}
-          </div>
+          </li>
         {% endfor %}
-      </div>
+      </ul>
     </div>
     
     <div id="skill_list">
       <h2> Tools </h2>
-      <div>
+      <ul>
         {% for tool in site.data.tools %}
-          <div>
+          <li>
           {{ tool.name }}
-          </div>
+          </li>
         {% endfor %}
-      </div>
+      </ul>
     </div>
   </div>
 </div>
-</div>
+
+</div> <!-- about_container --> 
 
 <!-- Volunteer Work -->
 
-<h1> Volunteer Work Section </h1>
+<h1> Volunteer Work </h1>
+
+{% for volunteer in site.volunteer %}
+
+<div class="volunteer_block">
+
+  <h2> {{ volunteer.title }} </h2>
+
+  <div id="vol_body">
+    <div id="info">
+      <div id="info_item">
+        <h3> Responsibilities: </h3>
+        <ul>
+        {% for resp in volunteer.responsibilities %}
+          <li>
+            {{ resp }}
+          </li>
+        {% endfor %}
+        </ul>    
+      </div> <!-- info_item -->
+
+      <div id="info_item">
+        <h3> Info: </h3>
+        <ul>
+          <li>
+            Years: {{ volunteer.years }}
+          </li>
+        </ul>    
+      </div> <!-- info_item -->
+    </div> <!-- info -->
+    <div id="collage">
+    {% for ph in volunteer.photos %}
+
+      <img src= "{{ ph }}">
+
+    {% endfor %}
+    </div> <!-- collage -->
+  </div> <!-- vol_body -->
+
+</div> <!-- volunteer_block -->
+
+{% endfor %}
+
+<!-- Socials -->
+

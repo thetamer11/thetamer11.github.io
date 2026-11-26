@@ -24,6 +24,9 @@ platforms:
 
 role: Software Engineer
 
+Responsibilities:
+- TBD
+
 ---
 
-I developed our quest system, save system, game-flow, items, and porting
+I've been apart of Spyro's development since day 1. This section will be updated upon the release of Spyro: A Realm Beyond

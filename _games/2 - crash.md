@@ -9,7 +9,7 @@ trailer: "https://www.youtube.com/embed/becrLd9GOB4?si=ivil7X_zyLzGOq-C"
 
 icon: assets\images\games\CTR.jpg
 
-development-time: 1 years
+development-time: 1 year
 release-date: 2023
 
 engine: Unreal 4
@@ -23,7 +23,11 @@ platforms:
 - Xbox One
 
 company: Tfb
+
+Responsibilities:
+- Porting
+- Integrating internal services
+
 ---
 
-Test huh.
-huhhuh
+I joined Toys For Bob a year before the release of Crash Team Rumble as a Network Engineer. During that time I worked to integrate our internal services (Demonware) along with porting our game to Play Station and Xbox. 

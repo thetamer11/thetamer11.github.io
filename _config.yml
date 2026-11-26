@@ -37,6 +37,8 @@ plugins:
 collections:
   games:
     output: false
+  volunteer:
+    output: false
 
 # Exclude from processing.
 # The following items will not be processed, by default.
