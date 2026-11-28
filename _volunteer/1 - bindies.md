@@ -2,10 +2,10 @@
 title: Boston Indies
 
 photos:
-- assets\images\games\Spyro.jpg
-- assets\images\games\CTR.jpg
-- assets\images\games\Spyro.jpg
-- assets\images\games\CTR.jpg
+- assets\images\volunteer\bindies\blueprint_talk.jpg
+- assets\images\volunteer\bindies\demo_fan_library.jpg
+- assets\images\volunteer\bindies\demo_openspace.jpg
+- assets\images\volunteer\bindies\fall_meetup.jpg
 
 responsibilities:
 - Event Planning
