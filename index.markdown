@@ -159,6 +159,8 @@ layout: home
 
 {% endif %}
 
+<hr>
+
 {% endfor %}
 </div>
 
@@ -231,12 +233,8 @@ layout: home
       </div> <!-- info_item -->
 
       <div id="info_item">
-        <h3> Info: </h3>
-        <ul>
-          <li>
-            Years: {{ volunteer.years }}
-          </li>
-        </ul>    
+        <h3> About: </h3>
+        {{ volunteer.content }}    
       </div> <!-- info_item -->
     </div> <!-- info -->
     <div id="collage">
@@ -250,7 +248,20 @@ layout: home
 
 </div> <!-- volunteer_block -->
 
+<hr>
+
 {% endfor %}
 
 <!-- Socials -->
 
+<hr>
+
+<h1>Contact</h1>
+
+<div class="socials"> 
+{% for social in site.data.socials %}
+  <a href="{{ social.link }}">
+    <img src="{{ social.image }}">
+  </a>
+{% endfor %}
+</div> <!-- Socials -->

@@ -111,3 +111,17 @@ body {
     padding-bottom: 2%;
     padding-right: 2%;
 }
+
+
+// Socials
+
+.socials {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.socials img {
+    size: 1px;
+    width: 3em;
+    height: 3em;
+}
