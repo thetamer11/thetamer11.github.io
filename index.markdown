@@ -107,7 +107,7 @@ layout: home
 
   <div id="software_info">
 
-    <div class="text_content">
+    <div id="software_block">
 
       <div id="text_item">
         <h2>Project Info:</h2>
@@ -117,6 +117,9 @@ layout: home
           </li>
           <li>
             Role: <strong>{{ game.Role }}</strong>
+          </li>
+          <li>
+            Company: <strong> {{ game.Company }}</strong>
           </li>
         </ul>
       </div> <!-- text_item -->
@@ -143,11 +146,18 @@ layout: home
         </ul>
       </div> <!-- text_item -->
 
-    </div> <!-- text_content -->
+      <div id="text_item">
+        <h2>Customers:</h2>
+        <ul>
+          {% for cust in game.Customers %}
+          <li> 
+            {{ cust }}
+          </li>
+          {% endfor %}
+        </ul>
+      </div> <!-- text_item -->
 
-    <div id="image">
-      <img id="CompanyImage" src="{{ game.icon }}">
-    </div>
+    </div> <!-- text_content -->
 
   </div> <!-- Software_info -->
   
@@ -163,51 +173,6 @@ layout: home
 
 {% endfor %}
 </div>
-
-
-
-<!-- About Container -->
-
-<div id="about_container">
-
-<div>
-  <h1>Skills</h1>
-  <div class="skills_container">
-  
-    <div id="skill_list">
-      <h2>Engines</h2>
-      <div>
-        {% for engine in site.data.engines %}
-          <img class="skill_logo" src= "{{ engine.image }}">
-        {% endfor %}
-      </div>
-    </div>
-    
-    <div id="skill_list">
-      <h2>Languages</h2>
-      <ul>
-        {% for lang in site.data.langs %}
-          <li>
-          {{ lang.name }}
-          </li>
-        {% endfor %}
-      </ul>
-    </div>
-    
-    <div id="skill_list">
-      <h2> Tools </h2>
-      <ul>
-        {% for tool in site.data.tools %}
-          <li>
-          {{ tool.name }}
-          </li>
-        {% endfor %}
-      </ul>
-    </div>
-  </div>
-</div>
-
-</div> <!-- about_container --> 
 
 <!-- Volunteer Work -->
 
@@ -246,11 +211,54 @@ layout: home
     </div> <!-- collage -->
   </div> <!-- vol_body -->
 
+  <hr>
+
 </div> <!-- volunteer_block -->
 
-<hr>
-
 {% endfor %}
+
+<!-- About Container -->
+
+<div id="about_container">
+
+<div>
+  <h1>Skills</h1>
+  <div class="skills_container">
+  
+    <div id="skill_list">
+      <h2>Engines</h2>
+      <div id="engine_list">
+        {% for engine in site.data.engines %}
+          <img class="skill_logo" src= "{{ engine.image }}">
+        {% endfor %}
+      </div>
+    </div>
+    
+    <div id="skill_list">
+      <h2 id="skill_header">Languages</h2>
+      <ul>
+        {% for lang in site.data.langs %}
+          <li>
+          {{ lang.name }}
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+    
+    <div id="skill_list">
+      <h2> Tools </h2>
+      <ul>
+        {% for tool in site.data.tools %}
+          <li>
+          {{ tool.name }}
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</div>
+
+</div> <!-- about_container --> 
 
 <!-- Socials -->
 

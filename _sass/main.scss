@@ -43,10 +43,20 @@ body {
     align-items: start;
 }
 
+#engine_list {
+    display: grid;
+    align-items: center;
+    grid-template-columns: auto auto auto;
+}
+
 .skill_logo {
     size:1px;
     width: 3em;
     height: 3em;
+}
+
+#skill_header {
+    text-align: center;
 }
 
 
@@ -82,12 +92,10 @@ body {
 // Project Info Section - Software
 
 #software_info {
-    display: grid;
-    align-items: left;
-    grid-template-columns: auto auto;
+    align-items: center;
 }
 
-.text_container {
+#software_block {
     display: grid;
     align-items: left;
     grid-template-columns: auto auto;
@@ -103,6 +111,11 @@ body {
 .volunteer_block #collage {
     display: grid;
     grid-template-columns: auto auto;
+}
+
+#collage img {
+    width: 280;
+    height: auto;
 }
 
 .volunteer_block img {

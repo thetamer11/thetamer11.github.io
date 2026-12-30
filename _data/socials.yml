@@ -1,6 +1,3 @@
-- name: Blusky
-  image: assets\images\socials\bsky.png
-  link: https://bsky.app/profile/gavincamlin.bsky.social
 - name: Linkedin
   image: assets\images\socials\linkedin.png
   link: https://www.linkedin.com/in/gavincamlin/
